@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+    <h1>📍 Auto Detect Crop Advisor</h1>
+    <p>Location & weather are detected automatically.</p>
+</div>
+
+<div class="card">
+    <h3>Weather</h3>
+    <p>Temp: {{ weather.temp }} °C</p>
+    <p>Humidity: {{ weather.humidity }}%</p>
+    <p>Rainfall: {{ weather.rainfall }} mm</p>
+</div>
+
+<div class="card">
+    <h3>Recommended Crops</h3>
+    {% for c in crops %}
+        <p>{{ c.crop }} — {{ c.confidence }}%</p>
+    {% endfor %}
+</div>
+
+{% endblock %}

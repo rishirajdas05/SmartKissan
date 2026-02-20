@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h1>✍️ Manual Crop Recommendation</h1>
+
+<div class="card">
+    <form method="post">
+        {% csrf_token %}
+        <label>Temperature</label><br>
+        <input type="number" name="temp"><br><br>
+
+        <label>Humidity</label><br>
+        <input type="number" name="humidity"><br><br>
+
+        <label>Rainfall</label><br>
+        <input type="number" name="rainfall"><br><br>
+
+        <button type="submit">Recommend</button>
+    </form>
+</div>
+
+{% endblock %}
